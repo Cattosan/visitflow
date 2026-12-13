@@ -1,0 +1,23 @@
+# Environment secrets
+.env
+backend/.env
+frontend/.env
+
+# Logs and runtime artifacts
+logs/
+backend/logs/
+*.log
+backend/mockdata/*.db-wal
+backend/mockdata/*.db-shm
+
+# Frontend build and dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Compiled binaries and OS files
+visitflow-server
+backend/visitflow-backend
+*.exe
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
